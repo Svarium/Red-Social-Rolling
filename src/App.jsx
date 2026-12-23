@@ -1,4 +1,6 @@
-import Publicacion from "./components/Publicacion"
+import ListaUsuarios from "./components/ListaUsuarios"
+import Muro from "./components/Muro"
+
 
 function App() {
  
@@ -13,8 +15,10 @@ function App() {
         </h1>
 
         {/* ACA VAMOS A LLAMAR A OTRO COMPONENTE: */}
-        <Publicacion/>
+        <ListaUsuarios/>
 
+        <Muro/>
+        
       </div>
 
     </main>

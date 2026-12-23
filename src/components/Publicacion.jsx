@@ -45,7 +45,7 @@ function Publicacion() {
             </button>
         </div>
 
-        <Comentarios />
+       
 
     </article>
   )
